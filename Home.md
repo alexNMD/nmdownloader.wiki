@@ -1,4 +1,4 @@
-# Usage
+# Quick start
 
 ## Download the required files
 ```shell
