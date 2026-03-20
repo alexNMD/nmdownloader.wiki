@@ -5,7 +5,7 @@
 mkdir ./nmdownloader
 cd ./nmdownloader
 
-wget -O compose.yml https://github.com/alexNMD/nmdownloader/releases/latest/download/compose.yml
+wget -O compose.yml https://github.com/alexNMD/nmdownloader/releases/latest/download/compose.yaml
 wget -O .env https://github.com/alexNMD/nmdownloader/releases/latest/download/example.env
 ```
 
