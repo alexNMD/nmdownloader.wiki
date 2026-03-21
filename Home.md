@@ -10,11 +10,16 @@ wget -O .env https://github.com/alexNMD/nmdownloader/releases/latest/download/ex
 ```
 
 ## Populate the .env file with custom values
+### Donwloader
+| Variable                   | Explanation                                                                                                                            |
+|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| MEDIA_PATH  | Location where your downloaded files are stored.   
+
 ### Discord
 | Variable                   | Explanation                                                                                                                            |
 |----------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
 | DISCORD_TOKEN              | The bot authentication token from Discord Developer Portal. Required to connect and authenticate your bot with Discord's API.          |
-| DISCORD_ADMINS             | JSON style list of Discord user IDs who have administrator privileges for bot commands and settings. Example: ["1234"] |
+| DISCORD_ADMINS             | JSON style list of Discord user IDs who have administrator privileges for bot commands and settings. Example: [1234] |
 | DISCORD_DEFAULT_CHANNEL_ID | The default Discord channel ID where the bot will send messages or notifications if no specific channel is specified.                  |
 
 ### Download plugins
