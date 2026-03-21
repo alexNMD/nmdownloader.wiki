@@ -13,7 +13,7 @@ wget -O .env https://github.com/alexNMD/nmdownloader/releases/latest/download/ex
 ### Donwloader
 | Variable                   | Explanation                                                                                                                            |
 |----------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| MEDIA_PATH  | Location where your downloaded files are stored.   
+| DOWNLOAD_PATH  | Location where your downloaded files are stored.   
 
 ### Discord
 | Variable                   | Explanation                                                                                                                            |
