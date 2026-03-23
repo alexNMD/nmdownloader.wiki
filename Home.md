@@ -26,7 +26,7 @@ wget -O .env https://github.com/alexNMD/nmdownloader/releases/latest/download/ex
 #### 1fichier
 | Variable                   | Explanation                                                                                                                            |
 |----------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| DOWNLOAD_UN_FICHIER_TOKEN  | Authentication token for the file download service API. Used to authorize and authenticate requests to download files.   
+| UN_FICHIER_API_TOKEN  | Authentication token for the file download service API. Used to authorize and authenticate requests to download files.   
 
 ## Start the containers
 ```
