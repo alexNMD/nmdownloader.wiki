@@ -22,6 +22,11 @@ wget -O .env https://github.com/alexNMD/nmdownloader/releases/latest/download/ex
 | DISCORD_ADMINS             | JSON style list of Discord user IDs who have administrator privileges for bot commands and settings. Example: [1234] |
 | DISCORD_DEFAULT_CHANNEL_ID | The default Discord channel ID where the bot will send messages or notifications if no specific channel is specified.                  |
 
+### themoviedb (TMDB)
+| Variable                   | Explanation                                                                                                                            |
+|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| TMDB_API_KEY  | Authentication API KEY to allow the downloader to fetch poster from TMDB Api.   
+
 ### Download plugins
 #### 1fichier
 | Variable                   | Explanation                                                                                                                            |
